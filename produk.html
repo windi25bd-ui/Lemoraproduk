@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - Lemora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand-logo">Lemora</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html">Tentang</a></li>
+      <li><a href="produk.html" class="active">Produk</a></li>
+      <li><a href="testimoni.html">Testimoni</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-badge-btn" onclick="openCartModal()">🛒 <span id="cart-count">0</span></button>
+      <button class="btn-wa-outline" onclick="directWhatsAppOwner()">Pesan Via WhatsApp</button>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <h1 class="section-heading-center">Pilih rasa lemon favoritmu!</h1>
+
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="assets/prod_1.png" alt="Le Fame Sari Lemon 200ml">
+        <div class="product-name">Le Fame Sari Lemon 200ml</div>
+        <div class="product-price">Rp. 36.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Le Fame Sari Lemon 200ml', 36000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_2.png" alt="Le Fame Body Scrup Lemon Organik">
+        <div class="product-name">Le Fame Body Scrup Lemon Organik</div>
+        <div class="product-price">Rp. 35.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Le Fame Body Scrup Lemon Organik', 35000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_3.png" alt="Lemuno Herbal">
+        <div class="product-name">Lemuno Herbal</div>
+        <div class="product-price">Rp. 47.500</div>
+        <button class="btn-add-cart" onclick="addToCart('Lemuno Herbal', 47500)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_4.png" alt="Man Jadda Lemon">
+        <div class="product-name">Man Jadda Lemon</div>
+        <div class="product-price">Rp. 50.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Man Jadda Lemon', 50000)">+</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/prod_5.png" alt="Green Tea Lemon">
+        <div class="product-name">Green Tea Lemon</div>
+        <div class="product-price">Rp. 10.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Green Tea Lemon', 10000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_6.png" alt="Sulemon Minuman Buah">
+        <div class="product-name">Sulemon Minuman Buah</div>
+        <div class="product-price">Rp. 12.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Sulemon Minuman Buah', 12000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_7.png" alt="Lemuno Herbal">
+        <div class="product-name">Lemuno Herbal</div>
+        <div class="product-price">Rp. 47.500</div>
+        <button class="btn-add-cart" onclick="addToCart('Lemuno Herbal (Lemon Tea)', 47500)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_8.png" alt="Madu Lemon 250gr">
+        <div class="product-name">Madu Lemon 250gr</div>
+        <div class="product-price">Rp. 35.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Madu Lemon 250gr', 35000)">+</button>
+      </div>
+
+      <div class="product-card">
+        <img src="assets/prod_9.png" alt="Sea Salt Lemon 100gr">
+        <div class="product-name">Sea Salt Lemon 100gr</div>
+        <div class="product-price">Rp. 10.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Sea Salt Lemon 100gr', 10000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_10.png" alt="Madu Lemon 1000gr">
+        <div class="product-name">Madu Lemon 1000gr</div>
+        <div class="product-price">Rp. 109.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Madu Lemon 1000gr', 109000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_11.png" alt="Essence Lemon">
+        <div class="product-name">Essence Lemon</div>
+        <div class="product-price">Rp. 38.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Essence Lemon', 38000)">+</button>
+      </div>
+      <div class="product-card">
+        <img src="assets/prod_12.png" alt="Gula Aren 100gr">
+        <div class="product-name">Gula Aren 100gr</div>
+        <div class="product-price">Rp. 15.000</div>
+        <button class="btn-add-cart" onclick="addToCart('Gula Aren 100gr', 15000)">+</button>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="brand-logo" style="font-size:28px;">Lemora</div>
+      <p class="footer-tagline">Satu Lemon, Sejuta Kebaikan Sehatmu.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>QUICK LINKS</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="produk.html">Product</a></li>
+          <li><a href="tentang.html">About</a></li>
+          <li><a href="testimoni.html">Testimonial</a></li>
+          <li><a href="kontak.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="produk.html">Sari Lemon</a></li>
+          <li><a href="produk.html">Minuman Lemon</a></li>
+          <li><a href="produk.html">Lemon Tea</a></li>
+          <li><a href="produk.html">Lemon Oil</a></li>
+          <li><a href="produk.html">Lemon Body Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACT US</h4>
+        <ul>
+          <li><a href="#" onclick="directWhatsAppOwner(); return false;">WhatsApp</a></li>
+          <li><a href="kontak.html">Alamat Usaha</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>FOLLOW US</h4>
+        <ul>
+          <li><a href="https://instagram.com/lemoraproduk" target="_blank">Instagram</a></li>
+          <li><a href="https://tiktok.com/@lemoraproduk" target="_blank">TikTok</a></li>
+          <li><a href="https://facebook.com/lemoraproduk" target="_blank">Facebook</a></li>
+          <li><a href="https://shopee.co.id" target="_blank">Shopee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-cta">
+      <h3>Let's Get Fresh with LEMORA!</h3>
+      <p>Sudah menemukan produk lemon favoritmu? Yuk, pesan sekarang!</p>
+      <button class="btn-wa-green" onclick="orderCartViaWhatsApp()">💬 Order Via WhatsApp</button>
+    </div>
+  </footer>
+
+  <div id="cart-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 style="margin-bottom:12px;">Keranjang Belanja Lemora</h3>
+      <div id="cart-items-list"></div>
+      <p style="margin:14px 0;font-weight:800;">Total: <span id="cart-total-price">Rp 0</span></p>
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button class="btn-wa-outline" onclick="closeCartModal()">Tutup</button>
+        <button class="btn-wa-green" onclick="orderCartViaWhatsApp()">Pesan ke Owner (WA)</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

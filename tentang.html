@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tentang Kami - Lemora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="index.html" class="brand-logo">Lemora</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="tentang.html" class="active">Tentang</a></li>
+      <li><a href="produk.html">Produk</a></li>
+      <li><a href="testimoni.html">Testimoni</a></li>
+      <li><a href="kontak.html">Kontak</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="cart-badge-btn" onclick="openCartModal()">🛒 <span id="cart-count">0</span></button>
+      <button class="btn-wa-outline" onclick="directWhatsAppOwner()">Pesan Via WhatsApp</button>
+    </div>
+  </header>
+
+  <main class="page-section">
+    <div class="tentang-grid">
+      <div>
+        <h1 class="hero-title" style="font-size:clamp(36px,4.5vw,56px);">Dari kebun petani, langsung ke gelasmu</h1>
+        <p class="tentang-text">
+          Lemora dimulai dari satu pertanyaan: kenapa lemon segar yang bagus sulit didapat di dekat kita? Kami bekerja sama dengan petani lemon organik, memetik saat matang, lalu memeras dan mengemasnya dalam hitungan jam. Tanpa pengawet, tanpa pewarna, tanpa perisa buatan.
+        </p>
+        <div class="stats-grid">
+          <div class="stat-box">
+            <div class="stat-num">100%</div>
+            <div class="stat-label">Lemon Organik</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">0</div>
+            <div class="stat-label">Pengawet Buatan</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-num">24 jam</div>
+            <div class="stat-label">Dari Petik Ke Botol</div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="assets/tentang_lemons.png" alt="Lemon Organik Segar Lemora" style="width:100%;max-width:470px;display:block;margin:auto;">
+      </div>
+    </div>
+
+    <div class="tentang-bottom">
+      <div>
+        <h2 style="font-size:clamp(30px,3.8vw,44px);font-weight:800;margin-bottom:18px;">Perjalanan Kesegaran Lemora</h2>
+        <img src="assets/tentang_journey.png" alt="Kebun Petani - Panen Lemon - Pengolahan - Pengemasan" class="journey-img">
+      </div>
+      <div class="komitmen-card">
+        <div class="komitmen-pill">Komitmen Kami</div>
+        <ul class="komitmen-list">
+          <li><span class="check-circle">✓</span> Bahan baku pilihan &amp; organik</li>
+          <li><span class="check-circle">✓</span> Proses higienis dan terjaga</li>
+          <li><span class="check-circle">✓</span> Rasa segar dan alami</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="brand-logo" style="font-size:28px;">Lemora</div>
+      <p class="footer-tagline">Satu Lemon, Sejuta Kebaikan Sehatmu.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>QUICK LINKS</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="produk.html">Product</a></li>
+          <li><a href="tentang.html">About</a></li>
+          <li><a href="testimoni.html">Testimonial</a></li>
+          <li><a href="kontak.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EXPLORE</h4>
+        <ul>
+          <li><a href="produk.html">Sari Lemon</a></li>
+          <li><a href="produk.html">Minuman Lemon</a></li>
+          <li><a href="produk.html">Lemon Tea</a></li>
+          <li><a href="produk.html">Lemon Oil</a></li>
+          <li><a href="produk.html">Lemon Body Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>CONTACT US</h4>
+        <ul>
+          <li><a href="#" onclick="directWhatsAppOwner(); return false;">WhatsApp</a></li>
+          <li><a href="kontak.html">Alamat Usaha</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>FOLLOW US</h4>
+        <ul>
+          <li><a href="https://instagram.com/lemoraproduk" target="_blank">Instagram</a></li>
+          <li><a href="https://tiktok.com/@lemoraproduk" target="_blank">TikTok</a></li>
+          <li><a href="https://facebook.com/lemoraproduk" target="_blank">Facebook</a></li>
+          <li><a href="https://shopee.co.id" target="_blank">Shopee</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-cta">
+      <h3>Let's Get Fresh with LEMORA!</h3>
+      <p>Sudah menemukan produk lemon favoritmu? Yuk, pesan sekarang!</p>
+      <button class="btn-wa-green" onclick="orderCartViaWhatsApp()">💬 Order Via WhatsApp</button>
+    </div>
+  </footer>
+
+  <div id="cart-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <h3 style="margin-bottom:12px;">Keranjang Belanja Lemora</h3>
+      <div id="cart-items-list"></div>
+      <p style="margin:14px 0;font-weight:800;">Total: <span id="cart-total-price">Rp 0</span></p>
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button class="btn-wa-outline" onclick="closeCartModal()">Tutup</button>
+        <button class="btn-wa-green" onclick="orderCartViaWhatsApp()">Pesan ke Owner (WA)</button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
