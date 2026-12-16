@@ -125,13 +125,13 @@ cartBackdrop.addEventListener("click", closeCart);
 
 document.getElementById("checkoutWaBtn").addEventListener("click", () => {
   if (cart.length === 0) {
-    window.open("https://wa.me/6281267003000?text=Halo%20Lemora%2C%20saya%20ingin%20bertanya%20tentang%20produk%20lemon.", "_blank");
+    window.open("https://wa.me/6281365254669?text=Halo%20Lemora%2C%20saya%20ingin%20bertanya%20tentang%20produk%20lemon.", "_blank");
     return;
   }
   const lines = cart.map((c, i) => `${i + 1}. ${c.name} (${c.qty}x) = ${formatRupiah(c.price * c.qty)}`);
   const total = cart.reduce((s, c) => s + c.price * c.qty, 0);
   const msg = `Halo Lemora! Saya ingin memesan:%0A${lines.join("%0A")}%0A%0ATotal: ${formatRupiah(total)}`;
-  window.open(`https://wa.me/6281267003000?text=${msg}`, "_blank");
+  window.open(`https://wa.me/6281365254669?text=${msg}`, "_blank");
 });
 
 function showToast(text) {
